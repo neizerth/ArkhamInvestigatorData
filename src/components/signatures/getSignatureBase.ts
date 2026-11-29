@@ -42,6 +42,11 @@ export const getSignatureBase = (card: ArkhamCardsInvestigator) => {
 		return;
 	}
 
+	// Thumbnail-only fan investigators need a square image; otherwise they render as empty/gray
+	if (!hasSpecial && !card.square_image_url) {
+		return;
+	}
+
 	const canonical = card.pack.official;
 	const custom = card.pack.code === "zcu";
 	const official = (!custom && card.pack.cycle.code === "zffg") || canonical;
