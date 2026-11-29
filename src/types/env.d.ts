@@ -7,5 +7,8 @@ declare namespace NodeJS {
 		ARKHAM_BUILD_FAN_REPO_ARCHIVE_URL: string;
 		ARKHAM_BUILD_FAN_REPO_FOLDER_NAME: string;
 		IMAGES_ASSETS_URL: string;
+		OTA_HOSTS: string;
+		DATA_HOSTS: string;
+		ASSET_HOSTS: string;
 	}
 }

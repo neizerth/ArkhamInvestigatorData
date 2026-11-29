@@ -4,4 +4,6 @@
 /templates
 /images
 .github
+.env
+.env.*
 .env.example

@@ -1,5 +1,13 @@
 import { getArkhamCardsUpdates } from "@/components/meta";
-import { APP_VERSION, CACHE_DIR, DIST_DIR, MIN_CLIENT_VERSION } from "@/config";
+import {
+	APP_VERSION,
+	ASSET_HOSTS,
+	CACHE_DIR,
+	DATA_HOSTS,
+	DIST_DIR,
+	MIN_CLIENT_VERSION,
+	OTA_HOSTS,
+} from "@/config";
 import { signatures as data } from "@/data";
 import assets from "@/data/assets.json";
 import { createJSONReader, createJSONWriter } from "@/features";
@@ -23,6 +31,9 @@ export const createInvestigatorsCache = async (languages: string[] = []) => {
 		iconsCount,
 		arkhamCardsUpdates,
 		assets,
+		ota_hosts: OTA_HOSTS,
+		data_hosts: DATA_HOSTS,
+		asset_hosts: ASSET_HOSTS,
 	};
 
 	const build: Build = {

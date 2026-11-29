@@ -22,6 +22,10 @@ export type BuildInfo = {
 	iconsCount: number;
 	arkhamCardsUpdates: ArkhamCardsUpdate[];
 	assets: AssetInfo[];
+	/** Expo Updates protocol hosts; omitted/empty = no remote contribution */
+	ota_hosts?: string[];
+	data_hosts?: string[];
+	asset_hosts?: string[];
 };
 
 export type Build = BuildInfo & {
